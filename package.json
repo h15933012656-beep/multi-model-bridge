@@ -1,0 +1,16 @@
+{
+  "name": "multi-model-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bridge OpenAI Responses API to multiple backends (DeepSeek, MiMo, etc.)",
+  "scripts": {
+    "start": "node ./server.mjs",
+    "start:mock": "node ./server.mjs",
+    "smoke": "node ./smoke-test.mjs",
+    "test": "node ./test-bridge.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,29 @@
+Multi-Model Bridge 使用说明
+
+一、启动服务
+双击：启动.cmd
+启动后会自动打开管理页面：http://127.0.0.1:8788/
+
+二、配置后端
+在管理页面中：
+1. DeepSeek 后端：填写 API Key，点击"测试"验证连接
+2. 添加新后端：点击"添加后端"，填写名称、Base URL、API Key、模型列表
+3. 点击"获取模型"可自动从上游获取可用模型列表
+
+三、cc switch / Codex 配置
+base_url = http://127.0.0.1:8788/v1
+model    = deepseek-v4-pro (或其他已配置的模型名)
+api_key  = my-bridge-key
+
+四、换模型
+直接修改 cc switch 里的 model 即可，桥接会自动路由到对应后端。
+
+五、管理页面功能
+- 查看所有已配置的后端状态
+- 添加/删除后端
+- 测试后端连接
+- 自动获取上游模型列表
+- 路由测试：输入模型名查看路由目标
+
+六、安全提醒
+各后端的 API Key 文件（如 api-key.txt、mimo-api-key.txt）是明文保存的，不要发给别人。

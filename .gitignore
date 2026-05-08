@@ -1,0 +1,7 @@
+# API Keys
+api-key.txt
+mimo-api-key.txt
+*.key
+
+# Node
+node_modules/

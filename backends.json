@@ -1,0 +1,29 @@
+{
+  "backends": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com",
+      "apiKeyFile": "api-key.txt",
+      "models": [
+        "deepseek-v4-pro",
+        "deepseek-chat"
+      ],
+      "defaultModel": "deepseek-v4-pro"
+    },
+    {
+      "id": "mimo",
+      "name": "MiMo",
+      "baseUrl": "https://token-plan-cn.xiaomimimo.com/v1",
+      "apiKeyFile": "mimo-api-key.txt",
+      "models": [
+        "mimo-v2.5-pro",
+        "mimo-v2.5",
+        "mimo-v2-pro",
+        "mimo-v2-omni"
+      ],
+      "defaultModel": "mimo-v2.5-pro"
+    }
+  ],
+  "defaultBackend": "deepseek"
+}
